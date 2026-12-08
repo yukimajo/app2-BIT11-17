@@ -1,0 +1,42 @@
+[
+    {
+     "id":"1",
+     "name":"5060 ti",
+     "price": 22834, 
+     "image":"https://galax.com/wp-content/uploads/2025/04/UKR_7488-Run-RGB.png",
+     "type": "GPU",
+     "qty" : 275
+    },
+    {
+        "id":"2",
+        "name":"iphone duo 512GB",
+        "price":103900,
+        "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzg3dGWhbRJdkUQRtIBwIx3DoGzXmb1xVmkg42obwT4Q&s=10" ,
+         "type":"phone",
+         "qty": 10021
+    },
+    {
+        "id":"3",
+         "name":"",
+         "price" :8990,
+         "image":"https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3pZj9fGp03vAu7x-Qbmv8sF0PFR4nA80YU67lIaXFzw&s=10",
+         "type":"Ram",
+         "qty":43
+    },
+    {
+        "id":"4",
+        "name":"kawasaki ninja",
+        "price":215000,
+        "image":"https://www.checkraka.com/uploaded/logo/d5/d53803f9a53e1e570f2f80e3e76e14f5.webp",
+        "type":"motorcycle",
+        "qty":1
+    },
+      {
+        "id":"5",
+        "name":"oryx",
+        "price":128516,
+        "image":"https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ5tLoh6CG9EViv1zWrURuWcEilVXEO60-fcEAXc4zrgQPbYpP8PVLQv9oxFaAn1UFURnE8jQih70bOebOFc2lr_BQIG7hHbF7I1KMpJSfSmjL8R_lguk4cLw",
+        "type":"Electric guitar",
+        "qty":67
+    }
+]
